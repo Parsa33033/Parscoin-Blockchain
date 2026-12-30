@@ -1,3 +1,3 @@
-# Bitcoin-Blockchain
-a simple Bitcoin Blockchain system using multicast socket to connect multiple wallets(computers) together. with Graphical User Interface
+# Parscoin-Blockchain
+a simple Blockchain system using multicast socket to connect multiple wallets(computers) together. with Graphical User Interface
 ![STM32 board](BlockchainGUI.jpg?raw=true "NES on STM32")
